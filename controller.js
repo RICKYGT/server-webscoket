@@ -3,10 +3,10 @@ require('dotenv').config();
 const { io } = require('socket.io-client');
 const axios = require('axios');
 
-const office_id = process.env.OFFICE_ID || "1";
-const office_name = process.env.OFFICE_NAME || "Office 1";
-const WS_URL = process.env.WS_URL || "http://192.168.1.66:4000";
-const SECRET_KEY = process.env.SECRET_KEY || "changeme-secret-key";
+const office_id = process.env.OFFICE_ID;
+const office_name = process.env.OFFICE_NAME;
+const WS_URL = process.env.WS_URL;
+const SECRET_KEY = process.env.SECRET_KEY;
 
 console.log("🚀 Starting PC Agent...");
 console.log("🔌 Connecting to:", WS_URL);
